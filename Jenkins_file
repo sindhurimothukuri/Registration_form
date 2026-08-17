@@ -1,0 +1,11 @@
+pipeline {
+    agent any
+
+    stages {
+        stage('Deploy html site') {
+            steps {
+                echo 'publishHTML([allowMissing: false, alwaysLinkToLastBuild: false, icon: '', includes: '**/*Registration_form', keepAll: false, reportDir: 'Registration_form', reportFiles: 'index.html', reportName: 'Registration_form', reportTitles: '', useWrapperFileDirectly: true])''
+            }
+        }
+    }
+}
